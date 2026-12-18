@@ -1,0 +1,34 @@
+#include<stdio.h>
+//Functionforaddition int
+add(int a, int b)
+{
+returna+b;
+}
+//Functionforsubtraction
+int subtract(int a, int b)
+{
+returna-b;
+}
+//Functionformultiplication int
+multiply(int a, int b)
+{
+returna* b;
+}
+//Functionfordivision
+floatdivide(inta,intb)
+{
+return(float)a/b;
+}
+int main()
+{
+inta, b;
+printf("Enter two numbers: ");
+scanf("%d %d", &a, &b);
+printf("\nAddition=%d",add(a,b));
+printf("\nSubtraction = %d", subtract(a, b));
+printf("\nMultiplication=%d",multiply(a,b)); if
+(b != 0)
+printf("\nDivision=%.2f",divide(a,b)); else
+printf("\nDivisionisnotpossible");
+return 0;
+}
